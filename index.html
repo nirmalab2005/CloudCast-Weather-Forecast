@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudCast - Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-cloud cloud-one"></div>
+    <div class="background-cloud cloud-two"></div>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="logo">☁ CloudCast</div>
+            <p>Weather Forecast Dashboard</p>
+        </header>
+
+        <section class="search-section">
+            <form id="searchForm">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search your city..."
+                    required
+                >
+                <button type="submit" id="searchButton">
+                    Search
+                </button>
+            </form>
+        </section>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <section class="current-card">
+            <div class="current-top">
+                <div>
+                    <p class="small-title">CURRENT WEATHER</p>
+                    <h1 id="cityName">Search a city</h1>
+                    <p id="countryName">Discover the weather</p>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">☁️</div>
+            </div>
+
+            <div class="temperature" id="temperature">--°C</div>
+            <h2 id="weatherDescription">Waiting for search</h2>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <span>Highest</span>
+                    <strong id="maxTemp">--°C</strong>
+                </div>
+
+                <div class="detail">
+                    <span>Lowest</span>
+                    <strong id="minTemp">--°C</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-grid" id="forecastGrid">
+                <p class="empty-message">
+                    Search a city to view the forecast.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Powered by Open-Meteo API</p>
+            <p>CloudCast © 2026</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
